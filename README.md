@@ -15,7 +15,7 @@ Tools > Add-ons > Install from file. Restart Anki.
    is tried first.
 3. Pick the deck and check that the field names are right.
 4. Click **Preview** to see the first 30 notes before they are changed.
-5. Click **Switch to Japanese**. Altered cards are cached and can be reverted by clicking **Revert to English**.
+5. Click **Switch to Japanese**. Click **Revert to English** to undo all converted cards.
 
 ## Dictionary
 
