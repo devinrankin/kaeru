@@ -1,9 +1,6 @@
 # Kaeru
 
-An Anki add-on that converts Japanese-to-English vocabulary decks to Japanese-to-Japanese.
-
-Replaces the English definitions in a Japanese vocabulary deck with Japanese
-ones. English definitions are cached and can be reverted to at any time. Needs Anki 23.10 or later.
+An Anki add-on that converts Japanese-to-English vocabulary decks to Japanese-to-Japanese. English definitions are cached and can be reverted to at any time. Needs Anki 23.10 or later.
 
 ## Install
 
@@ -17,8 +14,8 @@ Tools > Add-ons > Install from file. Restart Anki.
    dictionary in Yomitan zip format. With several, "Use first" sets which one
    is tried first.
 3. Pick the deck and check that the field names are right.
-4. Click **Preview** to see the first 30 notes.
-5. Click **Switch to Japanese**. **Revert to English** undoes it at any time.
+4. Click **Preview** to see the first 30 notes before they are changed.
+5. Click **Switch to Japanese**. Altered cards are cached and can be reverted by clicking **Revert to English**.
 
 ## Dictionary
 
