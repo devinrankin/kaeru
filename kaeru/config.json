@@ -1,0 +1,7 @@
+{
+  "max_senses": 3,
+  "include_examples": false,
+  "dictionary_url": "https://huggingface.co/datasets/daxida/wty-release/resolve/main/latest/dict/ja/ja/wty-ja-ja.zip",
+  "last_deck": "",
+  "field_choices": {}
+}

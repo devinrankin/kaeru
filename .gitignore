@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.ankiaddon
+.DS_Store
+# Created by Anki: personal settings and imported dictionaries
+kaeru/meta.json
+kaeru/user_files/*
+!kaeru/user_files/README.txt

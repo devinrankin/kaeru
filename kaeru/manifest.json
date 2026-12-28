@@ -1,0 +1,6 @@
+{
+  "package": "kaeru",
+  "name": "Kaeru",
+  "conflicts": ["japanese_definitions"],
+  "min_point_version": 231000
+}

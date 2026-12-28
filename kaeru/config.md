@@ -1,0 +1,4 @@
+- `max_senses`: how many meanings to put on a card (0 = all). Also set in the main window.
+- `include_examples`: add one example sentence per meaning when the dictionary has one.
+- `dictionary_url`: where "Download free dictionary" gets its file (any Yomitan-format zip).
+- `last_deck`, `field_choices`: remembered from the main window.
